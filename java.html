@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="java.css">
+</head> <!-- Closing head tag correctly -->
+
+<body>
+    <div class="navbar">
+        <h1>BookSky</h1>
+    </div>
+
+    <div class="container">
+        <div class="book">
+            <h2>Rich Dad Poor Dad</h2>
+            <h5>Robert</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur assumenda possimus reprehenderit expedita, molestias cupiditate, ratione laboriosam quis fugit aperiam, obcaecati sint? Doloremque aliquam nam ad nulla eligendi. Voluptatibus, neque.</p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+    </div>
+    
+    <div class="pop-overlay"></div>
+    <div class="pop-box">
+        <h2>Add Book</h2>
+        <form>
+            <input type="text" placeholder="Book Title" id="book-title"><br>
+            <input type="text" placeholder="Author" id="book-author"><br>
+            <textarea id="write" placeholder="Short Description"></textarea><br>
+            <button class="add-book">Add</button> <!-- Corrected the ID to class -->
+            <button class="cancel-book">Cancel</button> <!-- Corrected the ID to class -->
+        </form>
+    </div>
+
+    <button class="add" id="add-po">+</button> <!-- Removed incorrect onclick attribute -->
+    
+    <script src="java.js"></script>
+</body>
+</html>
